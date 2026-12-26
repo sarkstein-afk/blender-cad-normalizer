@@ -1,5 +1,7 @@
 # Blender CAD Normalizer Lite (Blender 4.2 – 4.5+)
 
+![Blender 4.5 Hardware Visualization Studio](https://sarkstein-afk.github.io/xuanchuang-3d-studio/assets/sku07_hero.jpg)
+
 Free MIT one-click Blender N-Panel add-on that detects millimeter-scaled CAD imports (`.STL`/`.OBJ` from FreeCAD, Fusion 360, or SolidWorks), converts `mm → m`, centers on XY, and grounds cleanly on `Z=0`.
 
 ## Install
